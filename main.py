@@ -8,6 +8,7 @@ TEXT = (
     "that held twice this week, then buyers step back in."
 )
 
+# Entry written verbatim; no network calls at run time.
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(TEXT)
